@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Construct Serviços & Engenharia | Natal - RN</title>
+  <meta name="description" content="Engenharia, projetos e execução com responsabilidade técnica. Recuperação estrutural, estruturas metálicas, reformas e construção civil em Natal/RN." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@200;300;400;500;600;700&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M45 40 C45 28 35 18 22 18 C9 18 0 28 0 40 C0 52 9 62 22 62 C29 62 35 59 39 54" stroke="white" stroke-width="2" fill="none"/>
+          <path d="M52 40 C52 22 39 8 22 8 C5 8 -8 22 -8 40 C-8 58 5 72 22 72 C34 72 44 65 49 55" stroke="white" stroke-width="1.2" fill="none" opacity="0.5"/>
+          <text x="58" y="47" font-family="Cormorant Garamond" font-size="26" font-weight="300" fill="white" letter-spacing="2">CONSTRUCT</text>
+          <line x1="58" y1="52" x2="200" y2="52" stroke="white" stroke-width="0.8" opacity="0.6"/>
+          <text x="100" y="64" font-family="Outfit" font-size="8" font-weight="300" fill="white" letter-spacing="4" text-anchor="middle">SERVIÇOS &amp; ENGENHARIA</text>
+        </svg>
+      </div>
+      <div class="loader-bar">
+        <div class="loader-progress" id="loader-progress"></div>
+      </div>
+      <p class="loader-text" id="loader-text">Carregando...</p>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <svg viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+          <path d="M35 30 C35 21 28 14 18 14 C8 14 1 21 1 30 C1 39 8 46 18 46 C23 46 27 44 30 40" stroke="currentColor" stroke-width="1.8" fill="none"/>
+          <path d="M41 30 C41 17 31 6 18 6 C5 6 -5 17 -5 30 C-5 43 5 54 18 54 C27 54 35 49 38 42" stroke="currentColor" stroke-width="1.1" fill="none" opacity="0.5"/>
+          <text x="50" y="36" font-family="Cormorant Garamond" font-size="20" font-weight="400" fill="currentColor" letter-spacing="1.5">CONSTRUCT</text>
+          <line x1="50" y1="40" x2="195" y2="40" stroke="currentColor" stroke-width="0.7" opacity="0.7"/>
+          <text x="120" y="50" font-family="Outfit" font-size="6.5" font-weight="300" fill="currentColor" letter-spacing="3.5" text-anchor="middle" opacity="0.9">SERVIÇOS &amp; ENGENHARIA</text>
+        </svg>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#recuperacao" class="nav-link">Recuperação</a>
+        <a href="#metalicas" class="nav-link">Metálicas</a>
+        <a href="#diferenciais" class="nav-link">Diferenciais</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="https://wa.me/5584991416928" target="_blank" class="nav-cta">Solicitar Orçamento</a>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-lines">
+        <div class="h-line"></div>
+        <div class="h-line"></div>
+        <div class="h-line"></div>
+        <div class="h-line"></div>
+        <div class="h-line"></div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Natal · Rio Grande do Norte
+      </div>
+
+      <h1 class="hero-title">
+        <span class="hero-title-line reveal-up delay-1">Engenharia</span>
+        <span class="hero-title-line hero-title-accent reveal-up delay-2">de Precisão</span>
+        <span class="hero-title-line reveal-up delay-3">& Excelência</span>
+      </h1>
+
+      <p class="hero-sub reveal-up delay-4">
+        Projetos complementares, recuperação estrutural, estruturas metálicas,<br>
+        reformas e construção civil com responsabilidade técnica.
+      </p>
+
+      <div class="hero-actions reveal-up delay-5">
+        <a href="https://wa.me/5584991416928?text=Olá! Gostaria de solicitar um orçamento." target="_blank" class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Fale com um Engenheiro
+        </a>
+        <a href="#servicos" class="btn-secondary">
+          Conheça as Soluções
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-stats reveal-up delay-6">
+        <div class="stat">
+          <span class="stat-num" data-target="100">0</span><span class="stat-sym">%</span>
+          <span class="stat-label">Normas ABNT</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="6">0</span>
+          <span class="stat-label">Áreas de Atuação</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="24">0</span><span class="stat-sym">h</span>
+          <span class="stat-label">Resposta Rápida</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Role para explorar</span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>Projetos Estruturais</span><span class="ticker-dot">◆</span>
+      <span>Recuperação Estrutural</span><span class="ticker-dot">◆</span>
+      <span>Estruturas Metálicas</span><span class="ticker-dot">◆</span>
+      <span>Reformas Prediais</span><span class="ticker-dot">◆</span>
+      <span>Manutenção Predial</span><span class="ticker-dot">◆</span>
+      <span>Construção Civil</span><span class="ticker-dot">◆</span>
+      <span>Laudos Técnicos</span><span class="ticker-dot">◆</span>
+      <span>Projetos Elétricos</span><span class="ticker-dot">◆</span>
+      <span>Projetos Hidrossanitários</span><span class="ticker-dot">◆</span>
+      <span>Projetos Estruturais</span><span class="ticker-dot">◆</span>
+      <span>Recuperação Estrutural</span><span class="ticker-dot">◆</span>
+      <span>Estruturas Metálicas</span><span class="ticker-dot">◆</span>
+      <span>Reformas Prediais</span><span class="ticker-dot">◆</span>
+      <span>Manutenção Predial</span><span class="ticker-dot">◆</span>
+      <span>Construção Civil</span><span class="ticker-dot">◆</span>
+      <span>Laudos Técnicos</span><span class="ticker-dot">◆</span>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <section class="sobre section" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-text">
+          <div class="section-tag reveal-up">Sobre a Empresa</div>
+          <h2 class="section-title reveal-up delay-1">
+            Engenharia aplicada à<br>
+            <em>segurança e durabilidade</em>
+          </h2>
+          <p class="sobre-desc reveal-up delay-2">
+            A Construct Serviços & Engenharia atua no setor da construção civil, oferecendo soluções técnicas em engenharia para obras residenciais, comerciais, industriais e institucionais.
+          </p>
+          <p class="sobre-desc reveal-up delay-3">
+            Com atuação pautada em critérios técnicos, segurança, planejamento e atendimento às normas brasileiras vigentes, entregamos soluções eficientes, duráveis e compatíveis com as necessidades de cada cliente.
+          </p>
+          <div class="sobre-norms reveal-up delay-4">
+            <span class="norm-tag">ABNT NBR 6118</span>
+            <span class="norm-tag">ABNT NBR 8800</span>
+            <span class="norm-tag">ABNT NBR 14931</span>
+            <span class="norm-tag">ABNT NBR 5674</span>
+            <span class="norm-tag">ABNT NBR 15575</span>
+          </div>
+          <a href="#contato" class="btn-outline reveal-up delay-5">Agendar Avaliação Técnica</a>
+        </div>
+
+        <div class="sobre-visual reveal-right">
+          <div class="sobre-card-stack">
+            <div class="sobre-card sobre-card-main">
+              <div class="sobre-card-icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="8" y="8" width="32" height="32" rx="2"/>
+                  <path d="M16 24h16M16 30h10M24 8v8M24 40v-8"/>
+                  <circle cx="24" cy="24" r="4"/>
+                </svg>
+              </div>
+              <h3>Responsabilidade Técnica</h3>
+              <p>Cada serviço desenvolvido com análise técnica rigorosa e controle de execução.</p>
+            </div>
+            <div class="sobre-card sobre-card-secondary">
+              <div class="card-geo">
+                <div class="geo-ring"></div>
+                <div class="geo-ring"></div>
+                <div class="geo-ring"></div>
+              </div>
+              <p class="card-geo-text">Natal · RN</p>
+            </div>
+            <div class="sobre-card sobre-card-accent">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" width="32">
+                <path d="M4 44L12 8L24 20L36 8L44 44"/>
+                <path d="M12 44V24M24 44V28M36 44V24"/>
+              </svg>
+              <span>Normas ABNT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos section" id="servicos">
+    <div class="servicos-bg">
+      <div class="bg-pattern"></div>
+    </div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">Nossos Serviços</div>
+        <h2 class="section-title">Soluções completas<br>em <em>Engenharia Civil</em></h2>
+        <p class="section-sub">Da concepção ao acabamento, atuamos em todas as etapas do seu projeto.</p>
+      </div>
+
+      <div class="servicos-grid">
+        <div class="servico-card reveal-up" data-delay="0">
+          <div class="sc-number">01</div>
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="4" y="4" width="40" height="40" rx="3"/>
+              <path d="M14 20h20M14 28h14M14 36h10"/>
+              <path d="M28 4v12h12"/>
+            </svg>
+          </div>
+          <h3>Projetos Complementares</h3>
+          <p>Estrutural em concreto armado, estruturas metálicas, instalações elétricas, hidrossanitárias, SPDA, combate a incêndio e climatização.</p>
+          <div class="sc-tags">
+            <span>Estrutural</span><span>Instalações</span><span>SPDA</span>
+          </div>
+          <div class="sc-arrow">→</div>
+        </div>
+
+        <div class="servico-card reveal-up" data-delay="1">
+          <div class="sc-number">02</div>
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 4L44 20v24H4V20L24 4z"/>
+              <path d="M16 44V28h16v16"/>
+              <path d="M24 4v12"/>
+            </svg>
+          </div>
+          <h3>Recuperação Estrutural</h3>
+          <p>Diagnóstico de patologias, tratamento de fissuras, reforço de vigas, pilares e fundações, recuperação de marquises e reservatórios.</p>
+          <div class="sc-tags">
+            <span>Patologias</span><span>Reforço</span><span>Laudos</span>
+          </div>
+          <div class="sc-arrow">→</div>
+        </div>
+
+        <div class="servico-card reveal-up" data-delay="2">
+          <div class="sc-number">03</div>
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 40h40"/>
+              <path d="M8 40V20l16-14 16 14v20"/>
+              <path d="M4 16l20-14 20 14"/>
+              <rect x="18" y="28" width="12" height="12"/>
+            </svg>
+          </div>
+          <h3>Estruturas Metálicas</h3>
+          <p>Coberturas, galpões, mezaninos, passarelas, escadas metálicas, plataformas, reforços estruturais e estruturas mistas.</p>
+          <div class="sc-tags">
+            <span>Galpões</span><span>Coberturas</span><span>Montagem</span>
+          </div>
+          <div class="sc-arrow">→</div>
+        </div>
+
+        <div class="servico-card reveal-up" data-delay="3">
+          <div class="sc-number">04</div>
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="4" y="16" width="40" height="28" rx="2"/>
+              <path d="M12 16V10a4 4 0 018 0v6"/>
+              <path d="M28 16V8a4 4 0 018 0v8"/>
+              <circle cx="24" cy="30" r="4"/>
+            </svg>
+          </div>
+          <h3>Reformas & Adequações</h3>
+          <p>Reformas prediais, adequações de layout, acessibilidade, correções de infiltrações, recuperação de pisos, fachadas e coberturas.</p>
+          <div class="sc-tags">
+            <span>Predial</span><span>Acessibilidade</span><span>Fachadas</span>
+          </div>
+          <div class="sc-arrow">→</div>
+        </div>
+
+        <div class="servico-card reveal-up" data-delay="4">
+          <div class="sc-number">05</div>
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="18"/>
+              <path d="M24 12v12l8 4"/>
+              <path d="M14 34l4-4M30 18l4-4"/>
+            </svg>
+          </div>
+          <h3>Manutenção Predial</h3>
+          <p>Manutenção preventiva e corretiva para preservar o desempenho da edificação, identificando falhas antes que se tornem problemas maiores.</p>
+          <div class="sc-tags">
+            <span>Preventiva</span><span>Corretiva</span><span>Laudo</span>
+          </div>
+          <div class="sc-arrow">→</div>
+        </div>
+
+        <div class="servico-card reveal-up" data-delay="5">
+          <div class="sc-number">06</div>
+          <div class="sc-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M6 42L18 8l12 20L42 8"/>
+              <path d="M6 42h36"/>
+              <circle cx="18" cy="28" r="3"/>
+              <circle cx="30" cy="20" r="3"/>
+            </svg>
+          </div>
+          <h3>Construção Civil</h3>
+          <p>Execução de obras residenciais, comerciais, industriais e públicas com planejamento, controle técnico e acompanhamento profissional.</p>
+          <div class="sc-tags">
+            <span>Residencial</span><span>Comercial</span><span>Industrial</span>
+          </div>
+          <div class="sc-arrow">→</div>
+        </div>
+      </div>
+
+      <div class="servicos-cta reveal-up">
+        <a href="https://wa.me/5584991416928?text=Olá! Gostaria de solicitar um orçamento para um serviço." target="_blank" class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Solicitar Orçamento Agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECUPERAÇÃO ESTRUTURAL -->
+  <section class="recuperacao section" id="recuperacao">
+    <div class="container">
+      <div class="rec-grid">
+        <div class="rec-visual reveal-left">
+          <div class="rec-diagram">
+            <div class="rec-layer rec-layer-1">
+              <span>Diagnóstico</span>
+              <div class="layer-line"></div>
+            </div>
+            <div class="rec-layer rec-layer-2">
+              <span>Planejamento</span>
+              <div class="layer-line"></div>
+            </div>
+            <div class="rec-layer rec-layer-3">
+              <span>Execução</span>
+              <div class="layer-line"></div>
+            </div>
+            <div class="rec-layer rec-layer-4">
+              <span>Monitoramento</span>
+              <div class="layer-line"></div>
+            </div>
+            <div class="rec-center">
+              <svg viewBox="0 0 80 80" fill="none" stroke="white" stroke-width="1.2">
+                <circle cx="40" cy="40" r="30"/>
+                <circle cx="40" cy="40" r="20"/>
+                <circle cx="40" cy="40" r="8"/>
+                <path d="M40 10v10M40 60v10M10 40h10M60 40h10"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="rec-content">
+          <div class="section-tag reveal-up">Destaque</div>
+          <h2 class="section-title reveal-up delay-1">
+            Recuperação<br><em>Estrutural</em>
+          </h2>
+          <p class="rec-desc reveal-up delay-2">
+            A recuperação estrutural é um dos nossos serviços de maior relevância técnica. Indicado quando a estrutura apresenta manifestações patológicas, perda de desempenho ou necessidade de reforço.
+          </p>
+
+          <div class="rec-items reveal-up delay-3">
+            <div class="rec-item">
+              <div class="rec-dot"></div>
+              <span>Tratamento de fissuras e trincas</span>
+            </div>
+            <div class="rec-item">
+              <div class="rec-dot"></div>
+              <span>Recuperação de armaduras expostas</span>
+            </div>
+            <div class="rec-item">
+              <div class="rec-dot"></div>
+              <span>Correção de corrosão em elementos estruturais</span>
+            </div>
+            <div class="rec-item">
+              <div class="rec-dot"></div>
+              <span>Recomposição de cobrimento de concreto</span>
+            </div>
+            <div class="rec-item">
+              <div class="rec-dot"></div>
+              <span>Reforço de vigas, pilares, lajes e fundações</span>
+            </div>
+            <div class="rec-item">
+              <div class="rec-dot"></div>
+              <span>Recuperação de reservatórios e marquises</span>
+            </div>
+            <div class="rec-item">
+              <div class="rec-dot"></div>
+              <span>Aplicação de argamassas técnicas e grautes</span>
+            </div>
+            <div class="rec-item">
+              <div class="rec-dot"></div>
+              <span>Emissão de laudos e relatórios técnicos</span>
+            </div>
+          </div>
+
+          <a href="https://wa.me/5584991416928?text=Olá! Preciso de avaliação técnica estrutural." target="_blank" class="btn-primary reveal-up delay-4">
+            Agendar Avaliação Técnica
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTRUTURAS METÁLICAS -->
+  <section class="metalicas section" id="metalicas">
+    <div class="met-bg"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">Especialidade</div>
+        <h2 class="section-title">Estruturas<br><em>Metálicas</em></h2>
+        <p class="section-sub">Soluções em aço com rapidez de execução, leveza estrutural e versatilidade arquitetônica.</p>
+      </div>
+
+      <div class="met-showcase">
+        <div class="met-items">
+          <div class="met-item reveal-up" data-delay="0">
+            <div class="met-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M4 36h32M4 36V20L20 8l16 12v16"/>
+                <path d="M4 16L20 4l16 12"/>
+              </svg>
+            </div>
+            <span>Coberturas Metálicas</span>
+          </div>
+          <div class="met-item reveal-up" data-delay="1">
+            <div class="met-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <rect x="2" y="10" width="36" height="26" rx="1"/>
+                <path d="M2 10L20 4l18 6"/>
+                <path d="M10 36V20h20v16"/>
+              </svg>
+            </div>
+            <span>Galpões</span>
+          </div>
+          <div class="met-item reveal-up" data-delay="2">
+            <div class="met-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <rect x="2" y="2" width="36" height="18" rx="1"/>
+                <rect x="2" y="22" width="36" height="16" rx="1"/>
+                <path d="M10 20v2M20 20v2M30 20v2"/>
+              </svg>
+            </div>
+            <span>Mezaninos</span>
+          </div>
+          <div class="met-item reveal-up" data-delay="3">
+            <div class="met-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M4 30L14 10l12 20M36 30L26 10l-12 20"/>
+                <path d="M4 30h32"/>
+              </svg>
+            </div>
+            <span>Passarelas</span>
+          </div>
+          <div class="met-item reveal-up" data-delay="4">
+            <div class="met-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M8 36V8M32 36V8M8 8l6-4M32 8l-6-4M14 4h12"/>
+                <path d="M8 14h24M8 20h24M8 26h24M8 32h24"/>
+              </svg>
+            </div>
+            <span>Escadas Metálicas</span>
+          </div>
+          <div class="met-item reveal-up" data-delay="5">
+            <div class="met-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <rect x="4" y="16" width="32" height="12" rx="1"/>
+                <path d="M10 16V8M20 16V8M30 16V8M10 28v8M20 28v8M30 28v8"/>
+              </svg>
+            </div>
+            <span>Plataformas</span>
+          </div>
+          <div class="met-item reveal-up" data-delay="6">
+            <div class="met-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M4 36L20 8l16 28"/>
+                <path d="M10 28h20"/>
+                <circle cx="20" cy="20" r="4"/>
+              </svg>
+            </div>
+            <span>Quadras Cobertas</span>
+          </div>
+          <div class="met-item reveal-up" data-delay="7">
+            <div class="met-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <rect x="4" y="4" width="32" height="32" rx="2"/>
+                <path d="M4 14h32M4 24h32M14 4v32M24 4v32"/>
+              </svg>
+            </div>
+            <span>Reforços Estruturais</span>
+          </div>
+        </div>
+
+        <div class="met-feature reveal-right">
+          <div class="met-feature-card">
+            <h3>Do projeto à montagem</h3>
+            <p>Atuamos em todas as etapas: desde o projeto e detalhamento técnico até a fabricação, montagem e instalação da estrutura.</p>
+            <div class="met-steps">
+              <div class="met-step">
+                <div class="step-num">01</div>
+                <div class="step-text">Projeto & Detalhamento</div>
+              </div>
+              <div class="met-connector"></div>
+              <div class="met-step">
+                <div class="step-num">02</div>
+                <div class="step-text">Fabricação</div>
+              </div>
+              <div class="met-connector"></div>
+              <div class="met-step">
+                <div class="step-num">03</div>
+                <div class="step-text">Montagem & Instalação</div>
+              </div>
+            </div>
+            <a href="https://wa.me/5584991416928?text=Olá! Quero saber sobre estruturas metálicas." target="_blank" class="btn-primary">
+              Solicitar Projeto Metálico
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="diferenciais section" id="diferenciais">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">Por que nos escolher</div>
+        <h2 class="section-title">Nossos<br><em>Diferenciais</em></h2>
+      </div>
+
+      <div class="dif-grid">
+        <div class="dif-card reveal-up" data-delay="0">
+          <div class="dif-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="20"/>
+              <path d="M16 24l6 6 10-12"/>
+            </svg>
+          </div>
+          <h3>Atendimento Técnico Especializado</h3>
+          <p>Avaliação individualizada de cada demanda, com base em conhecimento técnico de engenharia e experiência em campo.</p>
+        </div>
+
+        <div class="dif-card reveal-up" data-delay="1">
+          <div class="dif-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M6 42V20L24 6l18 14v22H6z"/>
+              <path d="M16 42V28h16v14"/>
+              <path d="M24 6v8"/>
+            </svg>
+          </div>
+          <h3>Experiência em Obras</h3>
+          <p>Vivência prática em execução, recuperação estrutural, reformas e manutenção predial em edificações diversas.</p>
+        </div>
+
+        <div class="dif-card reveal-up" data-delay="2">
+          <div class="dif-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="6" width="36" height="36" rx="3"/>
+              <path d="M14 18h20M14 26h14M14 34h8"/>
+              <path d="M30 6v10l10-10"/>
+            </svg>
+          </div>
+          <h3>Laudos e Relatórios Técnicos</h3>
+          <p>Emissão de pareceres, laudos e relatórios técnicos fundamentados em diagnóstico criterioso e normas vigentes.</p>
+        </div>
+
+        <div class="dif-card reveal-up" data-delay="3">
+          <div class="dif-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 4L44 18v26H4V18L24 4z"/>
+              <path d="M4 14l20-12 20 12"/>
+              <rect x="18" y="30" width="12" height="14"/>
+            </svg>
+          </div>
+          <h3>Soluções em Aço</h3>
+          <p>Projeto, fabricação e montagem de estruturas metálicas para diferentes tipos de obras com alto padrão executivo.</p>
+        </div>
+
+        <div class="dif-card reveal-up" data-delay="4">
+          <div class="dif-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="20" r="12"/>
+              <path d="M12 36l-4 8h32l-4-8"/>
+              <path d="M18 20l4 4 8-8"/>
+            </svg>
+          </div>
+          <h3>Normas Técnicas ABNT</h3>
+          <p>Todos os serviços desenvolvidos e executados conforme as normas brasileiras aplicáveis, garantindo segurança e conformidade.</p>
+        </div>
+
+        <div class="dif-card reveal-up" data-delay="5">
+          <div class="dif-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="18"/>
+              <path d="M24 12v12l8 4"/>
+            </svg>
+          </div>
+          <h3>Planejamento & Prazos</h3>
+          <p>Cada serviço com análise técnica, definição de etapas e controle de execução para cumprimento de prazos estabelecidos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORÁRIO -->
+  <section class="horario-section">
+    <div class="container">
+      <div class="horario-card reveal-up">
+        <div class="horario-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" width="40">
+            <circle cx="24" cy="24" r="20"/>
+            <path d="M24 12v12l8 5"/>
+          </svg>
+        </div>
+        <div class="horario-info">
+          <h3>Horário de Atendimento</h3>
+          <p>Segunda a Sexta · Horário Comercial</p>
+        </div>
+        <div class="horario-action">
+          <a href="https://wa.me/5584991416928" target="_blank" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Enviar mensagem agora
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato section" id="contato">
+    <div class="container">
+      <div class="contato-grid">
+        <div class="contato-info">
+          <div class="section-tag reveal-up">Fale Conosco</div>
+          <h2 class="section-title reveal-up delay-1">
+            Solicite seu<br><em>Orçamento</em>
+          </h2>
+          <p class="reveal-up delay-2">Atendemos obras residenciais, comerciais, industriais e públicas. Entre em contato e receba uma avaliação técnica personalizada.</p>
+
+          <div class="contact-items reveal-up delay-3">
+            <a href="https://wa.me/5584991416928" target="_blank" class="contact-item">
+              <div class="ci-icon ci-green">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <div>
+                <span class="ci-label">WhatsApp</span>
+                <span class="ci-value">(84) 99141-6928</span>
+              </div>
+            </a>
+
+            <a href="mailto:construct.enge@gmail.com" class="contact-item">
+              <div class="ci-icon ci-gold">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="ci-label">E-mail</span>
+                <span class="ci-value">construct.enge@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="https://instagram.com/constructo.eng" target="_blank" class="contact-item">
+              <div class="ci-icon ci-pink">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div>
+                <span class="ci-label">Instagram</span>
+                <span class="ci-value">@constructo.eng</span>
+              </div>
+            </a>
+
+            <div class="contact-item no-link">
+              <div class="ci-icon ci-blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="ci-label">Endereço</span>
+                <span class="ci-value">Praça Dom Vital, 512, Sala B<br>Cidade Alta · Natal/RN</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contato-form reveal-right">
+          <form class="form" id="contact-form">
+            <h3>Envie uma mensagem</h3>
+            <div class="form-group">
+              <label>Nome completo</label>
+              <input type="text" placeholder="Seu nome" required id="form-name"/>
+            </div>
+            <div class="form-group">
+              <label>Telefone / WhatsApp</label>
+              <input type="tel" placeholder="(00) 00000-0000" id="form-phone"/>
+            </div>
+            <div class="form-group">
+              <label>Serviço de interesse</label>
+              <select id="form-service">
+                <option value="">Selecione um serviço</option>
+                <option>Projetos Complementares</option>
+                <option>Recuperação Estrutural</option>
+                <option>Estruturas Metálicas</option>
+                <option>Reformas e Adequações</option>
+                <option>Manutenção Predial</option>
+                <option>Construção Civil</option>
+                <option>Laudo Técnico</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Mensagem</label>
+              <textarea placeholder="Descreva sua necessidade..." rows="4" id="form-message"></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Enviar via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <svg viewBox="0 0 200 65" fill="none" xmlns="http://www.w3.org/2000/svg" class="footer-logo">
+              <path d="M35 32 C35 23 28 16 18 16 C8 16 1 23 1 32 C1 41 8 48 18 48 C23 48 27 46 30 42" stroke="white" stroke-width="1.8" fill="none"/>
+              <path d="M41 32 C41 19 31 8 18 8 C5 8 -5 19 -5 32 C-5 45 5 56 18 56 C27 56 35 51 38 44" stroke="white" stroke-width="1.1" fill="none" opacity="0.5"/>
+              <text x="50" y="38" font-family="Cormorant Garamond" font-size="21" font-weight="400" fill="white" letter-spacing="1.5">CONSTRUCT</text>
+              <line x1="50" y1="42" x2="196" y2="42" stroke="white" stroke-width="0.7" opacity="0.5"/>
+              <text x="120" y="52" font-family="Outfit" font-size="6.5" font-weight="300" fill="white" letter-spacing="3.5" text-anchor="middle" opacity="0.7">SERVIÇOS &amp; ENGENHARIA</text>
+            </svg>
+            <p>Engenharia aplicada à segurança, durabilidade e desempenho das edificações.</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Serviços</h4>
+            <ul>
+              <li><a href="#servicos">Projetos Complementares</a></li>
+              <li><a href="#recuperacao">Recuperação Estrutural</a></li>
+              <li><a href="#metalicas">Estruturas Metálicas</a></li>
+              <li><a href="#servicos">Reformas & Adequações</a></li>
+              <li><a href="#servicos">Manutenção Predial</a></li>
+              <li><a href="#servicos">Construção Civil</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contato</h4>
+            <ul>
+              <li><a href="https://wa.me/5584991416928" target="_blank">(84) 99141-6928</a></li>
+              <li><a href="mailto:construct.enge@gmail.com">construct.enge@gmail.com</a></li>
+              <li><a href="https://instagram.com/constructo.eng" target="_blank">@constructo.eng</a></li>
+              <li>Praça Dom Vital, 512, Sala B</li>
+              <li>Cidade Alta · Natal/RN</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Construct Serviços & Engenharia · Todos os direitos reservados</p>
+        <p>Serviços conforme normas ABNT vigentes</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/5584991416928?text=Olá! Vim pelo site e gostaria de um orçamento." target="_blank" class="whatsapp-float" id="whatsapp-float">
+    <svg viewBox="0 0 24 24" fill="white" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
